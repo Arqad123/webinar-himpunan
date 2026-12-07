@@ -1,0 +1,33 @@
+[
+  {
+    "kode": "W1",
+    "nama": "Karier di Cloud Engineering",
+    "ket": "Sabtu, 13 Des",
+    "sesi": [
+      "Pembukaan",
+      "Materi",
+      "Tanya jawab"
+    ]
+  },
+  {
+    "kode": "W2",
+    "nama": "Keamanan Aplikasi Web",
+    "ket": "Sabtu, 20 Des",
+    "sesi": [
+      "Pembukaan",
+      "OWASP Top 10",
+      "Demo",
+      "Tanya jawab"
+    ]
+  },
+  {
+    "kode": "W3",
+    "nama": "Membangun Portofolio GitHub",
+    "ket": "Sabtu, 27 Des",
+    "sesi": [
+      "Pembukaan",
+      "Materi",
+      "Review profil"
+    ]
+  }
+]

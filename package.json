@@ -1,0 +1,12 @@
+{
+  "name": "webinar-himpunan",
+  "version": "1.0.0",
+  "description": "Portal webinar himpunan (Nextcloud)",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
